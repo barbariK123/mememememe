@@ -1,0 +1,99 @@
+/* ===== GITHUB PAGES – FIRST PAGE ===== */
+
+@media (max-width: 1200px) {
+    .header {
+        padding: 20px 40px;
+    }
+
+    .hero {
+        padding: 60px 40px;
+        gap: 30px;
+    }
+
+    .hero img {
+        width: 360px;
+    }
+}
+
+@media (max-width: 992px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero img {
+        width: 100%;
+        max-width: 420px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .menu a {
+        margin: 0 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 34px;
+    }
+
+    .hero-text p {
+        font-size: 16px;
+    }
+
+    .products {
+        padding: 60px 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 26px;
+    }
+
+    .menu {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero-text h1 {
+        font-size: 26px;
+    }
+
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .card img {
+        height: 150px;
+    }
+
+    .products h2 {
+        font-size: 28px;
+    }
+
+    .socials img {
+        width: 32px;
+    }
+}
